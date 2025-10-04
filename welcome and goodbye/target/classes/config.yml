@@ -1,0 +1,2 @@
+join-message: "<green>Welcome <yellow><player></yellow>." # Using Minimessage Info: https://docs.papermc.io/misc/tools/minimessage-web-editor/
+quit-message: "<gray>See you next time <yellow><player></yellow>!"
